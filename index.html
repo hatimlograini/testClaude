@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario-Style Platform Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="game-info">
+            <div class="info-item">Level: <span id="level-display">1</span></div>
+            <div class="info-item">Lives: <span id="lives-display">3</span></div>
+            <div class="info-item">Score: <span id="score-display">0</span></div>
+        </div>
+        <canvas id="game-canvas"></canvas>
+        <div id="game-over" class="hidden">
+            <h2 id="game-over-text">Game Over!</h2>
+            <button id="restart-btn">Restart</button>
+        </div>
+        <div id="level-complete" class="hidden">
+            <h2>Level Complete!</h2>
+            <button id="next-level-btn">Next Level</button>
+        </div>
+        <div id="controls">
+            <p>Controls: Arrow Keys or WASD to move, Space to jump</p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
